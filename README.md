@@ -1,9 +1,9 @@
 # System Health Monitoring Script
 
-#Description
+# Description
 A simple Linux Bash script for basic system health monitoring using uptime, disk, and memory checks.
 
-##Tools used
+## Tools used
 Linux
 Bash
 Git and Github
