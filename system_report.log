@@ -1,0 +1,21 @@
+SYSTEM HEALTH REORT 
+Date and Time 
+Mon Dec 15 13:36:45 IST 2025
+
+Uptime
+ 13:36:45 up 16:47,  1 user,  load average: 0.00, 0.00, 0.00
+
+Disk usage
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdd       1007G  1.5G  955G   1% /
+
+memory usage
+               total        used        free      shared  buff/cache   available
+Mem:           7.6Gi       362Mi       7.1Gi       4.0Mi       151Mi       7.1Gi
+Swap:          2.0Gi          0B       2.0Gi
+
+top directory usage 
+4.0K	monitor.sh
+4.0K	system_report.log
+
+Report generated successfully
